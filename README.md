@@ -1,6 +1,33 @@
 # Huzur
 
-Namaz vakitleri, kıble, günlük ayet/dua/hadis önerisi, bildirimler ve ana ekran widget'ları sunan Flutter uygulaması (v1).
+Namaz vakitleri, kıble, günlük ayet/dua/hadis önerisi, bildirimler ve ana ekran widget'ları sunan Flutter uygulaması.
+
+*A Flutter app for Muslims: prayer times with notifications, qibla compass, daily verse/dua/hadith with recitation by Kaaba imams, prayer tracker, tasbih counter and Android home-screen widgets.*
+
+<p>
+  <img src="docs/screenshots/vakitler.png" width="200" alt="Vakitler">
+  <img src="docs/screenshots/kible.png" width="200" alt="Kıble">
+  <img src="docs/screenshots/icerik.png" width="200" alt="Günün içeriği">
+</p>
+<p>
+  <img src="docs/screenshots/zikir.png" width="200" alt="Zikirmatik">
+  <img src="docs/screenshots/namaz-takibi.png" width="200" alt="Namaz takibi">
+  <img src="docs/screenshots/ayarlar.png" width="200" alt="Ayarlar">
+</p>
+
+## Özellikler
+
+- **Namaz vakitleri:** Cihazda astronomik hesap (Diyanet ve diğer yöntemler), sıradaki vakte geri sayım, vakit ve "vakitten önce" bildirimleri
+- **Sessiz mod:** Tek dokunuşla 1 saat / 3 saat / sonraki vakte kadar susturma ve her gün tekrarlayan, ayarlanabilir sessiz saatler
+- **Kıble:** Pusula, kıble açısı ve Kâbe'ye uzaklık
+- **Günün içeriği:** Ruh hâline göre ayet önerisi, günün duası ve hadisi; zamana göre sure önerisi (ör. Cuma gecesi Kehf)
+- **Sesli okuma:** Kâbe imamları arasından seçilen sesle ayet ve dua dinleme; hadislerin Arapça seslendirilmesi
+- **Namaz takibi:** Kılınan namazları işaretleme, son 7 gün, seri ve kaza borcu sayacı
+- **Zikirmatik:** Dokunarak sayma, tur sayacı, elle sayı girme ve kendi zikrini ekleme
+- **Widget'lar:** Android ana ekranı için canlı vakit sayacı ve ayet/hadis widget'ı
+- **Reklam:** İbadet ekranlarına dokunmayan, yalnızca İçerik ve Ayarlar'da küçük AdMob banner
+
+**Teknolojiler:** Flutter / Dart, `adhan`, `geolocator`, `flutter_compass`, `flutter_local_notifications`, `just_audio`, `flutter_tts`, `home_widget`, `google_mobile_ads`; Android widget'ları Kotlin ile.
 
 ## Çalıştırma
 
